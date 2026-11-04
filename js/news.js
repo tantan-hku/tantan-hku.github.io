@@ -3,6 +3,13 @@
 
   const fallbackItems = [
     {
+      id: "2026-10-28-material-intelligence-cuhk", date: "2026-10-28", type: "meeting", featured: true,
+      cover: "images/news/2026-10-material-intelligence-seminar.jpg",
+      en: { title: "Tan Tan Invited as Discussant at CUHK Material Intelligence Seminar", summary: "Tan Tan served as an invited discussant at CUHK’s research seminar Material Intelligence: AI and the Making of Architecture.", url: "news/articles/2026-10-28-material-intelligence-cuhk.html" },
+      cn: { title: "譚坦受邀擔任中大 Material Intelligence 研討會 Discussant", summary: "譚坦受邀擔任香港中文大學建築學院研討會 Material Intelligence: AI and the Making of Architecture 的 discussant。", url: "news/articles/2026-10-28-material-intelligence-cuhk_cn.html" },
+      sc: { title: "谭坦受邀担任中大 Material Intelligence 研讨会 Discussant", summary: "谭坦受邀担任香港中文大学建筑学院研讨会 Material Intelligence: AI and the Making of Architecture 的 discussant。", url: "news/articles/2026-10-28-material-intelligence-cuhk_sc.html" }
+    },
+    {
       id: "2026-10-16-wuhan-engineering-management-forum", date: "2026-10-16", type: "meeting", featured: true,
       cover: "images/news/2026-10-wuhan-engineering-management-forum.jpg",
       en: { title: "Tan Tan Chairs Green and Sustainable Engineering Management Session in Wuhan", summary: "Tan Tan chaired Session 4 on green, low-carbon and sustainable engineering management at the Engineering Management Youth Academic Forum in Wuhan.", url: "news/articles/2026-10-16-wuhan-engineering-management-forum.html" },
