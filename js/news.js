@@ -3,6 +3,13 @@
 
   const fallbackItems = [
     {
+      id: "2026-11-02-daniela-mendez-internship", date: "2026-11-02", type: "visit", featured: true,
+      cover: "images/news/2026-11-daniela-internship-group.jpg",
+      en: { title: "Daniela Méndez López Completes ANID Doctoral Research Internship", summary: "Supported by Chile’s ANID Doctoral Research Internship Scholarship, Daniela Méndez López completed a visit from 3 August to 2 November 2026 and contributed to DfMA and generative design research.", url: "news/articles/2026-11-02-daniela-mendez-internship.html" },
+      cn: { title: "Daniela Méndez López 完成 ANID 博士研究實習訪問", summary: "獲智利 ANID 博士國際研究實習獎學金資助，Daniela Méndez López 於 2026年8月3日至11月2日來訪課題組，協助 DfMA 與生成式設計研究並順利結束訪問。", url: "news/articles/2026-11-02-daniela-mendez-internship_cn.html" },
+      sc: { title: "Daniela Méndez López 完成 ANID 博士研究实习访问", summary: "获智利 ANID 博士国际研究实习奖学金资助，Daniela Méndez López 于 2026年8月3日至11月2日来访课题组，协助 DfMA 与生成式设计研究并顺利结束访问。", url: "news/articles/2026-11-02-daniela-mendez-internship_sc.html" }
+    },
+    {
       id: "2026-10-28-material-intelligence-cuhk", date: "2026-10-28", type: "meeting", featured: true,
       cover: "images/news/2026-10-material-intelligence-seminar.jpg",
       en: { title: "Tan Tan Invited as Discussant at CUHK Material Intelligence Seminar", summary: "Tan Tan served as an invited discussant at CUHK’s research seminar Material Intelligence: AI and the Making of Architecture.", url: "news/articles/2026-10-28-material-intelligence-cuhk.html" },
