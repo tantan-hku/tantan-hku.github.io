@@ -19,9 +19,9 @@
     {
       id: "2026-11-27-russell-loveridge-digital-fabrication", date: "2026-11-27", type: "lecture", featured: true,
       cover: "images/news/2026-11-russell-loveridge-seminar-group.jpg",
-      en: { title: "Research Group Hosts Russell Loveridge on Digital Fabrication in AEC", summary: "Tan Tan hosted Dr. Russell Loveridge (ETH Zurich / NCCR Digital Fabrication) for the REC seminar Digital Fabrication as a Catalyst for Innovation in AEC.", url: "news/articles/2026-11-27-russell-loveridge-digital-fabrication.html" },
-      cn: { title: "研究團隊接待 Russell Loveridge 數字建造創新講座", summary: "譚坦主持接待 ETH Zurich / NCCR Digital Fabrication 的 Russell Loveridge 博士，舉辦 REC 研討會 Digital Fabrication as a Catalyst for Innovation in AEC。", url: "news/articles/2026-11-27-russell-loveridge-digital-fabrication_cn.html" },
-      sc: { title: "研究团队接待 Russell Loveridge 数字建造创新讲座", summary: "谭坦主持接待 ETH Zurich / NCCR Digital Fabrication 的 Russell Loveridge 博士，举办 REC 研讨会 Digital Fabrication as a Catalyst for Innovation in AEC。", url: "news/articles/2026-11-27-russell-loveridge-digital-fabrication_sc.html" }
+      en: { title: "Tan Tan Hosts Russell Loveridge on Digital Fabrication in AEC", summary: "Tan Tan hosted Dr. Russell Loveridge (ETH Zurich / NCCR Digital Fabrication) for the REC seminar Digital Fabrication as a Catalyst for Innovation in AEC.", url: "news/articles/2026-11-27-russell-loveridge-digital-fabrication.html" },
+      cn: { title: "譚坦主持 Russell Loveridge 數字建造創新講座", summary: "譚坦主持接待 ETH Zurich / NCCR Digital Fabrication 的 Russell Loveridge 博士，舉辦 REC 研討會 Digital Fabrication as a Catalyst for Innovation in AEC。", url: "news/articles/2026-11-27-russell-loveridge-digital-fabrication_cn.html" },
+      sc: { title: "谭坦主持 Russell Loveridge 数字建造创新讲座", summary: "谭坦主持接待 ETH Zurich / NCCR Digital Fabrication 的 Russell Loveridge 博士，举办 REC 研讨会 Digital Fabrication as a Catalyst for Innovation in AEC。", url: "news/articles/2026-11-27-russell-loveridge-digital-fabrication_sc.html" }
     },
     {
       id: "2026-11-20-iccrem-hong-kong", date: "2026-11-20", type: "talk", featured: true,
@@ -33,9 +33,9 @@
     {
       id: "2026-11-18-liz-varga-systems-thinking", date: "2026-11-18", type: "lecture", featured: true,
       cover: "images/news/2026-11-liz-varga-seminar-group.jpg",
-      en: { title: "Research Group Hosts Liz Varga CBE for Visiting Professor Visit and Seminar", summary: "Tan Tan hosted Professor Liz Varga CBE for a 12-day HKU Visiting Professor Scheme visit, including the REC seminar Systems Thinking and Digitalisation.", url: "news/articles/2026-11-18-liz-varga-systems-thinking.html" },
-      cn: { title: "研究團隊接待 Liz Varga CBE 訪問教授來訪並舉辦研討會", summary: "譚坦主持接待 Liz Varga CBE 教授為期12天的港大訪問教授計劃來訪，並舉辦 REC 研討會 Systems Thinking and Digitalisation。", url: "news/articles/2026-11-18-liz-varga-systems-thinking_cn.html" },
-      sc: { title: "研究团队接待 Liz Varga CBE 访问教授来访并举办研讨会", summary: "谭坦主持接待 Liz Varga CBE 教授为期12天的港大访问教授计划来访，并举办 REC 研讨会 Systems Thinking and Digitalisation。", url: "news/articles/2026-11-18-liz-varga-systems-thinking_sc.html" }
+      en: { title: "Tan Tan Hosts Liz Varga CBE for Visiting Professor Visit and Seminar", summary: "Tan Tan hosted Professor Liz Varga CBE for a 12-day HKU Visiting Professor Scheme visit, including the REC seminar Systems Thinking and Digitalisation.", url: "news/articles/2026-11-18-liz-varga-systems-thinking.html" },
+      cn: { title: "譚坦主持接待 Liz Varga CBE 訪問教授來訪並舉辦研討會", summary: "譚坦主持接待 Liz Varga CBE 教授為期12天的港大訪問教授計劃來訪，並舉辦 REC 研討會 Systems Thinking and Digitalisation。", url: "news/articles/2026-11-18-liz-varga-systems-thinking_cn.html" },
+      sc: { title: "谭坦主持接待 Liz Varga CBE 访问教授来访并举办研讨会", summary: "谭坦主持接待 Liz Varga CBE 教授为期12天的港大访问教授计划来访，并举办 REC 研讨会 Systems Thinking and Digitalisation。", url: "news/articles/2026-11-18-liz-varga-systems-thinking_sc.html" }
     },
     {
       id: "2026-11-02-daniela-mendez-internship", date: "2026-11-02", type: "visit", featured: true,
