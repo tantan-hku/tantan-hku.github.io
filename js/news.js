@@ -17,6 +17,13 @@
       sc: { title: "研究团队接待 Russell Loveridge 数字建造创新讲座", summary: "谭坦主持接待 ETH Zurich / NCCR Digital Fabrication 的 Russell Loveridge 博士，举办 REC 研讨会 Digital Fabrication as a Catalyst for Innovation in AEC。", url: "news/articles/2026-11-27-russell-loveridge-digital-fabrication_sc.html" }
     },
     {
+      id: "2026-11-20-iccrem-hong-kong", date: "2026-11-20", type: "talk", featured: true,
+      cover: "images/news/2026-11-iccrem-group.jpg",
+      en: { title: "Research Group Presents at ICCREM 2026 in Hong Kong", summary: "Tan Tan, Yalan Mei, and Zhuoran Zhang attended ICCREM 2026 in Hong Kong; Tan Tan chaired a session, and Yalan Mei presented two papers on MiC safety and accessibility.", url: "news/articles/2026-11-20-iccrem-hong-kong.html" },
+      cn: { title: "研究團隊參加香港 ICCREM 2026", summary: "譚坦、梅亞嵐與張卓然出席香港 ICCREM 2026；譚坦擔任 session chair，梅亞嵐匯報兩篇 MiC 安全與可達性論文。", url: "news/articles/2026-11-20-iccrem-hong-kong_cn.html" },
+      sc: { title: "研究团队参加香港 ICCREM 2026", summary: "谭坦、梅亚岚与张卓然出席香港 ICCREM 2026；谭坦担任 session chair，梅亚岚汇报两篇 MiC 安全与可达性论文。", url: "news/articles/2026-11-20-iccrem-hong-kong_sc.html" }
+    },
+    {
       id: "2026-11-18-liz-varga-systems-thinking", date: "2026-11-18", type: "lecture", featured: true,
       cover: "images/news/2026-11-liz-varga-seminar-group.jpg",
       en: { title: "Research Group Hosts Liz Varga CBE for Visiting Professor Visit and Seminar", summary: "Tan Tan hosted Professor Liz Varga CBE for a 12-day HKU Visiting Professor Scheme visit, including the REC seminar Systems Thinking and Digitalisation.", url: "news/articles/2026-11-18-liz-varga-systems-thinking.html" },
