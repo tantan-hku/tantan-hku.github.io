@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-04-yalan-talic-poster-showcase",
+    "date": "2026-12-04",
+    "type": "talk",
+    "cover": "images/news/2026-12-tdg-ar-embodiment-poster.jpg",
+    "featured": true,
+    "en": {
+      "title": "Yalan Mei Presents TDG AR Learning Poster at HKU Teaching & Learning Exploration Week",
+      "summary": "Yalan Mei presented the TDG project poster on embodied AR learning at HKU Teaching & Learning Exploration Week 2026 and received very good closing feedback.",
+      "url": "news/articles/2026-12-04-yalan-talic-poster-showcase.html"
+    },
+    "cn": {
+      "title": "梅亞嵐於港大教與學探索周展示 TDG AR 學習海報",
+      "summary": "梅亞嵐於港大 Teaching and Learning Exploration Week 2026 展示 TDG 具身 AR 學習結題海報，並獲 very good 結題反饋。",
+      "url": "news/articles/2026-12-04-yalan-talic-poster-showcase_cn.html"
+    },
+    "sc": {
+      "title": "梅亚岚于港大教与学探索周展示 TDG AR 学习海报",
+      "summary": "梅亚岚于港大 Teaching and Learning Exploration Week 2026 展示 TDG 具身 AR 学习结题海报，并获 very good 结题反馈。",
+      "url": "news/articles/2026-12-04-yalan-talic-poster-showcase_sc.html"
+    }
+  },
+  {
     "id": "2026-12-01-zhuoran-riba-asia-ai-forum",
     "date": "2026-12-01",
     "type": "meeting",
