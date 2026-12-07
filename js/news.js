@@ -3,6 +3,13 @@
 
   const fallbackItems = [
     {
+      id: "2026-12-01-zhuoran-riba-asia-ai-forum", date: "2026-12-01", type: "meeting", featured: true,
+      cover: "images/news/2026-12-zhuoran-riba-asia-ai-forum.jpg",
+      en: { title: "Zhuoran Zhang Attends RIBA Asia AI in Architecture Forum 2026", summary: "Zhuoran Zhang attended the RIBA Asia AI in Architecture Forum 2026 in Hong Kong, engaging with regional discussions on AI in architectural practice.", url: "news/articles/2026-12-01-zhuoran-riba-asia-ai-forum.html" },
+      cn: { title: "張卓然出席 RIBA Asia AI in Architecture Forum 2026", summary: "張卓然出席在香港舉行的 RIBA Asia AI in Architecture Forum 2026，參與人工智能與建築實踐的區域交流。", url: "news/articles/2026-12-01-zhuoran-riba-asia-ai-forum_cn.html" },
+      sc: { title: "张卓然出席 RIBA Asia AI in Architecture Forum 2026", summary: "张卓然出席在香港举行的 RIBA Asia AI in Architecture Forum 2026，参与人工智能与建筑实践的区域交流。", url: "news/articles/2026-12-01-zhuoran-riba-asia-ai-forum_sc.html" }
+    },
+    {
       id: "2026-11-27-russell-loveridge-digital-fabrication", date: "2026-11-27", type: "lecture", featured: true,
       cover: "images/news/2026-11-russell-loveridge-seminar-group.jpg",
       en: { title: "Research Group Hosts Russell Loveridge on Digital Fabrication in AEC", summary: "Tan Tan hosted Dr. Russell Loveridge (ETH Zurich / NCCR Digital Fabrication) for the REC seminar Digital Fabrication as a Catalyst for Innovation in AEC.", url: "news/articles/2026-11-27-russell-loveridge-digital-fabrication.html" },
