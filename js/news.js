@@ -3,6 +3,13 @@
 
   const fallbackItems = [
     {
+      id: "2026-11-18-liz-varga-systems-thinking", date: "2026-11-18", type: "lecture", featured: true,
+      cover: "images/news/2026-11-liz-varga-seminar-group.jpg",
+      en: { title: "Research Group Hosts Liz Varga CBE for Visiting Professor Visit and Seminar", summary: "Tan Tan hosted Professor Liz Varga CBE for a 12-day HKU Visiting Professor Scheme visit, including the REC seminar Systems Thinking and Digitalisation.", url: "news/articles/2026-11-18-liz-varga-systems-thinking.html" },
+      cn: { title: "研究團隊接待 Liz Varga CBE 訪問教授來訪並舉辦研討會", summary: "譚坦主持接待 Liz Varga CBE 教授為期12天的港大訪問教授計劃來訪，並舉辦 REC 研討會 Systems Thinking and Digitalisation。", url: "news/articles/2026-11-18-liz-varga-systems-thinking_cn.html" },
+      sc: { title: "研究团队接待 Liz Varga CBE 访问教授来访并举办研讨会", summary: "谭坦主持接待 Liz Varga CBE 教授为期12天的港大访问教授计划来访，并举办 REC 研讨会 Systems Thinking and Digitalisation。", url: "news/articles/2026-11-18-liz-varga-systems-thinking_sc.html" }
+    },
+    {
       id: "2026-11-02-daniela-mendez-internship", date: "2026-11-02", type: "visit", featured: true,
       cover: "images/news/2026-11-daniela-internship-group.jpg",
       en: { title: "Daniela Méndez López Completes ANID Doctoral Research Internship", summary: "Supported by Chile’s ANID Doctoral Research Internship Scholarship, Daniela Méndez López completed a visit from 3 August to 2 November 2026 and contributed to DfMA and generative design research.", url: "news/articles/2026-11-02-daniela-mendez-internship.html" },
